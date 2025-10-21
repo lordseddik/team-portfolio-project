@@ -108,3 +108,19 @@
                 transform: translateY(-10px);
             }
         }
+        
+        .animate-on-scroll {
+            opacity: 0;
+        }
+
+        .animate-on-scroll.animated {
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+
+        .animate-left {
+            opacity: 0;
+        }
+
+        .animate-left.animated {
+            animation: fadeInLeft 0.5s ease-out forwards;
+        }
